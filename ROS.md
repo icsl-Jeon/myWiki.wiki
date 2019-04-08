@@ -1,5 +1,5 @@
-# yaml 
-
+# launch file 
+## YAML
 **example of yaml file (parameters.yaml)**
 ```
 position_gain: {x: 6, y: 6, z: 6} // namespace: {parameter: value,....}
@@ -15,3 +15,15 @@ angular_rate_gain: {x: 0.52, y: 0.52, z: 0.18}
 ```
 nh.param("position_gain/x")
 ```
+
+## rosparam 
+**list of string as parameters (via argument substitution)**
+```
+<rosparam param="frame_names" subst_value="True">[$(arg tb0_frame_id), $(arg tb1_frame_id), $(arg tb2_frame_id)]</rosparam>
+```
+
+**list of string as parameters (No substitution)**
+```
+<rosparam param="frame_names">['hey', 'I am','Felipe']</rosparam>
+```
+
