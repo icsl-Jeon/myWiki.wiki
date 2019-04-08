@@ -11,7 +11,7 @@ angular_rate_gain: {x: 0.52, y: 0.52, z: 0.18}
 ``` 
 <rosparam command="load" file="/path/to/parameters.yaml" />
 ```
-**To use them in other cpp**
+**To use them in a node(cpp)**
 ```
 nh.param("position_gain/x")
 ```
