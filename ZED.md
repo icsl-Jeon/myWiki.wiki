@@ -15,4 +15,8 @@ nvidia-smi
 
 Visit the official site and download deb file 
 
- 
+If another version is required, 
+```
+sudo apt-get --purge remove 'cuda*'
+sudo apt-get autoremove --purge 'cuda*'
+```
